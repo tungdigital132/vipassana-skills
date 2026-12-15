@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "packages": [
+    {
+      "id": "bat-chanh-dao",
+      "version": "1.0.0",
+      "license": "CC-BY-4.0",
+      "requires": [],
+      "files": [
+        {
+          "source": "principles/bat-chanh-dao/01-right-view.md",
+          "target": ".claude/principles/bat-chanh-dao/01-right-view.md",
+          "sha256": "feccf243fd72fd72d9106af787135cdb30a0e95ab0300df631c351039a578a41"
+        },
+        {
+          "source": "principles/bat-chanh-dao/02-right-intention.md",
+          "target": ".claude/principles/bat-chanh-dao/02-right-intention.md",
+          "sha256": "328479cf53433863ffc853ab826f713d6e7f9fa032ff23258f349d75091da264"
+        },
+        {
+          "source": "principles/bat-chanh-dao/03-right-speech.md",
+          "target": ".claude/principles/bat-chanh-dao/03-right-speech.md",
+          "sha256": "c8527300d3a862fa6bdd1e49c069a5533c5d15cefaa6994987ce0e33d84cd758"
+        },
+        {
+          "source": "principles/bat-chanh-dao/04-right-action.md",
+          "target": ".claude/principles/bat-chanh-dao/04-right-action.md",
+          "sha256": "0763468b25483e6a5c0feab6fbb281ea99b25a2dc6a27690f1821db0a1e52fdf"
+        },
+        {
+          "source": "principles/bat-chanh-dao/05-right-livelihood.md",
+          "target": ".claude/principles/bat-chanh-dao/05-right-livelihood.md",
+          "sha256": "88db272e7e6e7fb7cb13c60498e9e777b06860413475cacd5684f9baa853aa87"
+        },
+        {
+          "source": "principles/bat-chanh-dao/06-right-effort.md",
+          "target": ".claude/principles/bat-chanh-dao/06-right-effort.md",
+          "sha256": "50d1f9f0e9a541ae394172b0dccc9b496517242ecc8b3b6a1eea528a8e5d4de8"
+        },
+        {
+          "source": "principles/bat-chanh-dao/07-right-mindfulness.md",
+          "target": ".claude/principles/bat-chanh-dao/07-right-mindfulness.md",
+          "sha256": "f8716acc9b0d2b5c87cfb067cea43ac0fe346bb9cc4f62a964485cee185e63fc"
+        },
+        {
+          "source": "principles/bat-chanh-dao/08-right-concentration.md",
+          "target": ".claude/principles/bat-chanh-dao/08-right-concentration.md",
+          "sha256": "bf237498297750a895a1099538c663eb7ea4b8fc8ce18306c759323eadbd3799"
+        },
+        {
+          "source": "principles/bat-chanh-dao/LICENSE",
+          "target": ".claude/principles/bat-chanh-dao/LICENSE",
+          "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+        },
+        {
+          "source": "principles/bat-chanh-dao/bat-chanh-dao.md",
+          "target": ".claude/principles/bat-chanh-dao/bat-chanh-dao.md",
+          "sha256": "228d25e98e55bda244eb352d4f9ad0c057e4b20ba6539e1a36093c19b157c8a3"
+        }
+      ]
+    },
+    {
+      "id": "sati-context",
+      "version": "1.0.0",
+      "license": "CC-BY-4.0",
+      "requires": [
+        {
+          "id": "bat-chanh-dao",
+          "version": "1.0.0"
+        }
+      ],
+      "files": [
+        {
+          "source": "skills/sati-context/LICENSE",
+          "target": ".claude/skills/sati-context/LICENSE",
+          "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+        },
+        {
+          "source": "skills/sati-context/SKILL.md",
+          "target": ".claude/skills/sati-context/SKILL.md",
+          "sha256": "a65158d60de51d9f0c02c58f2f1f5cd8a80315d47b8d65d403cae94ede0fa1e4"
+        }
+      ]
+    }
+  ]
+}
